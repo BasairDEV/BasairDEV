@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-dark.svg" width="100%" alt="Basair Digital Solutions (بصائر): software engineering for organizations"/>
+  <img src="./assets/banner-dark.svg" width="100%" alt="Basair Digital Solutions (بصائر): software, DevOps and managed servers for organizations"/>
 </picture>
 
 **Software, built and kept running. Since 2020.**
@@ -12,6 +12,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-basairdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/basairdev)
 [![Facebook](https://img.shields.io/badge/Facebook-BasairDEV-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/BasairDEV)
 [![Snap Store](https://img.shields.io/badge/Snap%20Store-publisher-82BEA0?style=for-the-badge&logo=snapcraft&logoColor=white)](https://snapcraft.io/publisher/magedhdev)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201288883545)
 [![Email](https://img.shields.io/badge/Email-info%40basair.dev-0B1F4F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@basair.dev)
 
 <br/>
@@ -30,7 +31,7 @@
 
 **Basair Digital Solutions** (بصائر, "insight") has been building software in Cairo since 2020. In that time we have built more than 300 apps and systems, from large multi-branch enterprise platforms to small tools that do one thing well.
 
-Every project is led by an engineer with more than 16 years of hands-on experience, so the person you talk to at the start is the person who builds and runs it. We do not stop at handing over code. We deploy what we build, host it and keep it running, so you always know who to call when something needs attention. Our interfaces are Arabic-first, with full right-to-left support, and bilingual where it matters.
+Every project is built by a programmer with more than 16 years of hands-on experience, so the person you talk to at the start is the person who builds and runs it. We do not stop at handing over code. We deploy what we build, host it and keep it running, so you always know who to call when something needs attention. Our interfaces are Arabic-first, with full right-to-left support, and bilingual where it matters.
 
 This page shows only a handful of our most important projects. Most of the rest belong to private clients, and they stay private.
 
@@ -78,7 +79,7 @@ This page shows only a handful of our most important projects. Most of the rest 
 | ⚡ **Performance** | Finding what is slow and fixing it, and planning capacity before growth starts to hurt |
 | 🔍 **Audits and reviews** | A look at access control, data isolation, secrets and dependencies, ending with a findings list ordered by priority |
 | 🔄 **Migrations** | Moving a live system to another server, account or domain, with a plan we have rehearsed first |
-| 💬 **Support** | A direct line to the people who built and run your system |
+| 💬 **Support** | A direct line to the programmer who built and runs your system |
 
 ### 🤝 How you can work with us
 
@@ -196,8 +197,11 @@ A selection of the apps we publish under our own name on the official stores.
 
 Planning a new system, moving a server, or need someone to take over one that already exists? Send us a few lines about what you need and we will come back with questions and a plan. We meet in person across Greater Cairo, or online.
 
+<p align="center"><a href="mailto:info@basair.dev?subject=New%20project"><img src="https://img.shields.io/badge/Start%20a%20project-info%40basair.dev-0A56B0?style=for-the-badge&logo=maildotru&logoColor=white" alt="Start a project: info@basair.dev"/></a></p>
+
 - 🌐 **Website:** [basair.dev](https://basair.dev/)
 - ✉️ **Email:** [info@basair.dev](mailto:info@basair.dev)
+- 💬 **WhatsApp Business and phone:** [+20 128 888 3545](https://wa.me/201288883545)
 - 💼 **LinkedIn:** [company/basairdev](https://www.linkedin.com/company/basairdev)
 - 📘 **Facebook:** [facebook.com/BasairDEV](https://facebook.com/BasairDEV)
 - 🛍️ **Stores:** [Snapcraft](https://snapcraft.io/publisher/magedhdev) · Microsoft Store · Google Play · Flathub
@@ -211,7 +215,7 @@ Planning a new system, moving a server, or need someone to take over one that al
 
 **بصائر للحلول الرقمية** تبني البرمجيات في القاهرة منذ عام 2020. أنجزنا ما يزيد على ثلاثمئة تطبيق ونظام، من منصات مؤسسية كبيرة متعددة الفروع إلى أدوات صغيرة تؤدي مهمة واحدة بإتقان.
 
-يقود كل مشروع مهندس تتجاوز خبرته 16 عامًا، فمن تتحدث إليه في البداية هو من يبني النظام ويشغّله. لا نكتفي بتسليم الكود. ننشر ما نبنيه ونستضيفه ونُبقيه شغّالًا، فتعرف دائمًا من تتواصل معه حين يحتاج النظام إلى عناية.
+يتولّى كل مشروع مبرمج تتجاوز خبرته 16 عامًا، فمن تتحدث إليه في البداية هو من يبني النظام ويشغّله. لا نكتفي بتسليم الكود. ننشر ما نبنيه ونستضيفه ونُبقيه شغّالًا، فتعرف دائمًا من تتواصل معه حين يحتاج النظام إلى عناية.
 
 **شريك واحد لدورة الحياة كاملة: بناء، وتشغيل، ودعم.**
 
@@ -219,7 +223,7 @@ Planning a new system, moving a server, or need someone to take over one that al
 
 - 🏛️ منصات ويب وأنظمة مؤسسية متعددة الفروع بصلاحيات دقيقة وعزل صارم للبيانات
 - 📱 تطبيقات أندرويد، وتطبيقات سطح المكتب لويندوز ولينكس
-- 🛒 تجهيز التطبيقات ونشرها وإدارة إصداراتها على متاجر Google Play وMicrosoft Store وSnap Store وFlathub وغيرها
+- 🛒 تجهيز التطبيقات ونشرها وإدارة إصداراتها على المتاجر الرسمية: Google Play، Microsoft Store، Snap Store، Flathub وغيرها
 - 🗄️ تصميم قواعد البيانات وواجهات البرمجة والتكامل مع بوابات الدفع والأنظمة الخارجية
 - 📊 محركات تقارير تحوّل البيانات إلى ملفات احترافية بصيغة PDF أو Excel
 - 🎨 واجهات عربية أولًا بدعم كامل للاتجاه من اليمين إلى اليسار، وتصميم جرافيك
@@ -240,7 +244,7 @@ Planning a new system, moving a server, or need someone to take over one that al
 - ⚡ تحسين الأداء وتخطيط السعة قبل أن يتحوّل النمو إلى مشكلة
 - 🔍 مراجعات أمنية وتدقيق هندسي بقائمة ملاحظات مرتّبة بالأولوية
 - 🔄 نقل الأنظمة الحية بين الخوادم والنطاقات بخطة انتقال مُجرَّبة
-- 💬 دعم فني مباشر مع المهندسين الذين بنوا نظامك ويشغّلونه
+- 💬 دعم فني مباشر مع المبرمج الذي بنى نظامك ويشغّله
 
 **أعمالنا**
 
@@ -250,7 +254,7 @@ Planning a new system, moving a server, or need someone to take over one that al
 
 كل تسليم له إصدار برقم واضح وسجل تغييرات، ويُختبر قبل التسليم، مع صراحة تامة بشأن أي جزء لم يُختبر. لا نخترع بيانات: الأرقام والأسماء والأسعار تأتي من العميل أو من النظام المصدر.
 
-**للتواصل:** [basair.dev](https://basair.dev/) · [info@basair.dev](mailto:info@basair.dev) · السبت إلى الخميس، من 9 صباحًا إلى 6 مساءً بتوقيت القاهرة
+**للتواصل:** [basair.dev](https://basair.dev/) · [info@basair.dev](mailto:info@basair.dev) · واتساب بيزنس: [01288883545](https://wa.me/201288883545) · السبت إلى الخميس، من 9 صباحًا إلى 6 مساءً بتوقيت القاهرة
 
 </div>
 
