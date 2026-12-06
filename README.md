@@ -19,7 +19,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats-dark.svg" width="100%" alt="Basair at a glance: 6+ years building software, 300+ apps and systems, 150+ enterprise systems, 100+ products and apps, 4 official app stores"/>
+  <img src="./assets/stats-dark.svg" width="100%" alt="Basair at a glance: 16+ years of experience, 300+ apps and systems, 150+ enterprise systems, 100+ products and apps, 4 official app stores"/>
 </picture>
 
 </div>
@@ -30,7 +30,7 @@
 
 **Basair Digital Solutions** (بصائر, "insight") has been building software in Cairo since 2020. In that time we have built more than 300 apps and systems, from large multi-branch enterprise platforms to small tools that do one thing well.
 
-We do not stop at handing over code. We deploy what we build, host it and keep it running, so you always know who to call when something needs attention. Our interfaces are Arabic-first, with full right-to-left support, and bilingual where it matters.
+Every project is led by an engineer with more than 16 years of hands-on experience, so the person you talk to at the start is the person who builds and runs it. We do not stop at handing over code. We deploy what we build, host it and keep it running, so you always know who to call when something needs attention. Our interfaces are Arabic-first, with full right-to-left support, and bilingual where it matters.
 
 This page shows only a handful of our most important projects. Most of the rest belong to private clients, and they stay private.
 
@@ -209,9 +209,9 @@ Planning a new system, moving a server, or need someone to take over one that al
 
 ## 🇪🇬 نبذة بالعربية
 
-**بصائر للحلول الرقمية** تبني البرمجيات في القاهرة منذ عام 2020. أنجزنا خلال أكثر من ست سنوات ما يزيد على ثلاثمئة تطبيق ونظام، من منصات مؤسسية كبيرة متعددة الفروع إلى أدوات صغيرة تؤدي مهمة واحدة بإتقان.
+**بصائر للحلول الرقمية** تبني البرمجيات في القاهرة منذ عام 2020. أنجزنا ما يزيد على ثلاثمئة تطبيق ونظام، من منصات مؤسسية كبيرة متعددة الفروع إلى أدوات صغيرة تؤدي مهمة واحدة بإتقان.
 
-لا نكتفي بتسليم الكود. ننشر ما نبنيه ونستضيفه ونُبقيه شغّالًا، فتعرف دائمًا من تتواصل معه حين يحتاج النظام إلى عناية.
+يقود كل مشروع مهندس تتجاوز خبرته 16 عامًا، فمن تتحدث إليه في البداية هو من يبني النظام ويشغّله. لا نكتفي بتسليم الكود. ننشر ما نبنيه ونستضيفه ونُبقيه شغّالًا، فتعرف دائمًا من تتواصل معه حين يحتاج النظام إلى عناية.
 
 **شريك واحد لدورة الحياة كاملة: بناء، وتشغيل، ودعم.**
 
